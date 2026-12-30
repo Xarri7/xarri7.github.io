@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>СРЕЗ · Барбершоп — концепт Xarri</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Барбершоп. Интерактивная демонстрация сайта от Xarri. Организация вымышленная.">
+<link rel="stylesheet" href="demo.css"><script defer src="demo.js"></script>
+</head>
+<body class="srez">
+<div class="note"><a href="../index.html#demo">← Портфолио Xarri</a><span>Демо · без записи</span></div>
+<header><a href="#" class="brand">✳ СРЕЗ</a><nav><a href="#menu">Прайс</a><a href="#book">Запись</a></nav><a href="#book" class="btn">Записаться ↗</a></header>
+<main><section class="hero">
+<div><small>Караганда &nbsp; / &nbsp; Барбершоп</small><h1>Чёткий<br><i>срез.</i></h1>
+<p>От короткого кропа до длинных прядей. Подберём форму, с которой удобно каждый день.</p>
+<a class="btn" href="#menu">Выбрать стрижку ↘</a></div><div class="serial" aria-hidden="true">KRG / BARBER CLUB &nbsp; ✳</div></section>
+<div class="tape" aria-hidden="true"><span>СТРИЖКА &nbsp; ✳ &nbsp; БОРОДА &nbsp; ✳ &nbsp; БРИТЬЁ &nbsp; ✳ &nbsp; </span><span>СТРИЖКА &nbsp; ✳ &nbsp; БОРОДА &nbsp; ✳ &nbsp; БРИТЬЁ &nbsp; ✳ &nbsp; </span><span>СТРИЖКА &nbsp; ✳ &nbsp; БОРОДА &nbsp; ✳ &nbsp; БРИТЬЁ &nbsp; ✳ &nbsp; </span><span>СТРИЖКА &nbsp; ✳ &nbsp; БОРОДА &nbsp; ✳ &nbsp; БРИТЬЁ &nbsp; ✳ &nbsp; </span><span>СТРИЖКА &nbsp; ✳ &nbsp; БОРОДА &nbsp; ✳ &nbsp; БРИТЬЁ &nbsp; ✳ &nbsp; </span><span>СТРИЖКА &nbsp; ✳ &nbsp; БОРОДА &nbsp; ✳ &nbsp; БРИТЬЁ &nbsp; ✳ &nbsp; </span></div>
+<section class="section" id="menu"><small>01 &nbsp; / &nbsp; Прайс</small><h2>Услуги</h2><div id="items"></div></section>
+<section class="section book" id="book">
+<div><small>02 &nbsp; / &nbsp; Демонстрация</small><h2>Ваш визит</h2><p>Выберите мастера или оставьте первого свободного. Длительность зависит от услуги.</p></div>
+<form id="booking">
+<label>Услуга<select name="service"></select></label>
+<label>Мастер<select name="master"><option>Первый свободный</option><option>Арман</option><option>Илья</option><option>Никита</option></select></label>
+<label>Дата<select name="date"></select></label>
+<fieldset><legend>Время в Караганде</legend><div class="times"></div></fieldset>
+<button class="btn">Проверить запись ↗</button>
+<p class="fine">Все данные и цены условные. Ничего не отправляется.</p>
+</form>
+</section></main>
+<dialog aria-labelledby="check"><small>СРЕЗ / Демо</small><h2 id="check">Ваш выбор</h2><output></output><p>Это демонстрация. Реальной записи нет.</p><button class="btn" id="edit">Изменить</button> <button id="reset">Начать заново</button></dialog>
+<footer><b>СРЕЗ</b><a href="https://unsplash.com/photos/a-black-and-white-photo-of-a-barber-shop-gB7YczRx3GM">Фото · Unsplash ↗</a><a href="../index.html#contact">Хочу такой сайт ↗</a></footer>
+</body></html>

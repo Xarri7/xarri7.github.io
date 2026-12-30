@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0e">
+  <title>Хари (Xarri) — сайты, 3D и Telegram-боты | Караганда</title>
+  <meta name="description" content="Я Хари, основатель 4emfold из Караганды. Разрабатываю сайты и Telegram-ботов, работаю с WebGL, Python, C# и SQL. Обсудить задачу можно в Telegram">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Хари / Xarri — фронтенд-разработчик и основатель 4emfold">
+  <meta property="og:description" content="Посмотрите, как работает мой бот, потяните за край 3D-фигуры и соберите отчёт из двух таблиц прямо в браузере">
+  <meta property="og:image" content="https://xarri7.github.io/preview.jpg">
+  <meta property="og:image:alt" content="Xarri — скульптура из жидкого металла">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="case-crm.css">
+  <link rel="stylesheet" href="enquiry.css">
+  <script defer src="cases.js?v=10"></script>
+  <script defer src="studio.js?v=4"></script>
+  <script defer src="art.js?v=10"></script>
+  <script defer src="case-crm.js"></script>
+  <script defer src="enquiry.js"></script>
+  <script defer src="motion.js?v=8"></script>
+</head>
+<body>
+  <header class="wrap" id="top">
+    <a class="brand" href="#top" aria-label="Xarri, в начало"><svg viewBox="0 0 647 104" aria-hidden="true">
+            <path fill="currentColor" d="M1 2H24L76 44 128 2H150L87 52 151 102H127L75 60 23 102H0L64 52Z"/>
+            <path d="M156 108 220 9H236L300 108M178 72H278M317 102V9H415Q442 9 442 31V37Q442 58 415 58H317M394 58 450 108M473 102V9H571Q598 9 598 31V37Q598 58 571 58H473M550 58 606 108M640 2V102" stroke="currentColor" stroke-width="14" fill="none" stroke-linejoin="round"/>
+          </svg></a>
+    <button class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Меню" hidden><i></i><i></i></button>
+    <nav aria-label="Основное меню" id="navigation">
+      <a href="#work">Проекты</a><a href="#demo">Демо</a><a href="#services">Услуги</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a>
+    </nav>
+    <a class="git" href="https://t.me/qodesi"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 3.4c-.3-.34-.84-.34-1.68 0L2.65 10.2c-1.43.54-1.47 1.32-.31 1.7l4.52 1.46 10.52-6.62c.5-.32.95-.15.54.21l-8.58 7.77-.28 4.18c.44 0 .64-.2.9-.45l2.2-2.12 4.66 3.45c.87.48 1.5.24 1.73-.82l3.17-14.22c.13-.59.2-1.06.18-1.34Z"/></svg>Telegram <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="intro">
+        <div class="availability"><i></i>Открыт для проектов</div>
+        <h1 id="name" lang="en">Creative<svg class="spark" viewBox="0 0 100 100" aria-hidden="true"><path d="M46 1h8l-1 46h-6Z" transform="rotate(0 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(22.5 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(45 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(67.5 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(90 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(112.5 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(135 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(157.5 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(180 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(202.5 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(225 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(247.5 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(270 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(292.5 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(315 50 50)"/><path d="M46 1h8l-1 46h-6Z" transform="rotate(337.5 50 50)"/><circle cx="50" cy="50" r="6"/></svg><br><em>Developer</em></h1>
+        <p>Я Хари. Делаю сайты с&nbsp;интерактивной 3D-графикой, Telegram-ботов и&nbsp;приложения для&nbsp;бизнеса.</p>
+        <div class="cta">
+          <a class="primary" data-enquiry href="https://t.me/qodesi">Обсудить проект <span aria-hidden="true">↗</span></a>
+          <a class="jump" href="#work">Смотреть работы <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure>
+        <div class="halo" aria-hidden="true"></div>
+        <div aria-hidden="true" class="dust"></div>
+        <div class="stage"><canvas aria-label="Жидкий металл. Тяните за край или вращайте стрелками. Home возвращает исходный ракурс."></canvas></div>
+        <figcaption><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 2v20M2 12h20M8 6l4-4 4 4M8 18l4 4 4-4M6 8l-4 4 4 4m12-8 4 4-4 4"/></svg>Потяните за край</figcaption>
+      </figure>
+      <div class="hero-foot">
+        <div class="location"><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.5" ry="8"/><path d="M2 10h16"/></svg>Караганда, KZ <time></time></div>
+        <div class="art-tools" hidden>
+          <div class="shapes" role="group" aria-label="Форма скульптуры">
+            <button id="shape-prev" aria-label="Предыдущая форма"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+            <span id="shape-name" aria-live="polite">Узел</span>
+            <button id="shape-next" aria-label="Следующая форма"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+          </div>
+          <div class="materials" role="group" aria-label="Материал скульптуры" hidden>
+          <span id="finish">Хром</span>
+          <button aria-label="Хром" aria-pressed="true"></button>
+          <button aria-label="Ирис" aria-pressed="false"></button>
+          <button aria-label="Медь" aria-pressed="false"></button>
+        </div>
+          <div class="view-controls">
+            <button id="pause" aria-label="Остановить движение"><svg viewBox="0 0 24 24"><path class="stop" d="M8.5 5v14M15.5 5v14" stroke-width="2.8"/><path class="start" d="M7 4v16l12-8Z" fill="currentColor"/></svg></button>
+            <button id="expand" aria-label="Развернуть скульптуру" title="Развернуть скульптуру" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter wrap" id="work" aria-labelledby="work-title">
+      <div class="heading" data-rise>
+        <h2 id="work-title">Избранные <em>проекты</em></h2>
+        <a class="jump" href="https://github.com/Xarri7"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2c-3.06.67-3.7-1.29-3.7-1.29-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.68.08-.68 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.58 1.2 3.21.92.1-.71.38-1.2.7-1.47-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.29 3.03 1.13a10.5 10.5 0 0 1 5.5 0c2.1-1.42 3.02-1.13 3.02-1.13.6 1.51.22 2.63.11 2.91.71.77 1.13 1.75 1.13 2.95 0 4.23-2.58 5.15-5.03 5.43.4.34.75 1.01.75 2.04v2.96c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="projects">
+        <a class="project crm-project" href="#crm" data-open="crm" data-rise>
+          <div class="cover crm-cover" aria-hidden="true"></div>
+          <div class="row"><h3>4emtype CRM</h3><i class="go" aria-hidden="true">↗</i></div>
+          <p>Общая доска заказов и оплат для студии</p>
+        </a>
+        <a class="project" href="#team-site" data-open="team-site" data-rise>
+          <div class="cover team">
+            <img src="desktop.jpg" alt="" width="1265" height="712" loading="lazy">
+            <img src="mobile.jpg" alt="" width="375" height="844" loading="lazy">
+          </div>
+          <div class="row"><h3>4emfold</h3><i class="go" aria-hidden="true">↗</i></div>
+          <p>Сайт моей команды с брифом в три шага</p>
+        </a>
+        <a class="project" href="#corruptionnet" data-open="corruptionnet" data-rise>
+          <div class="cover bot" aria-hidden="true">
+            <div class="phone-ui">
+              <span class="notch"></span>
+              <div class="bot-id"><i>С</i><div>CorruptionNET<small>бот</small></div></div>
+              <div class="bubbles"><span>Где это произошло?</span><span>В офисе</span><span>У вас есть материалы?</span></div>
+              <div class="options">Есть переписка</div><div class="options">Нет материалов</div>
+            </div>
+          </div>
+          <div class="row"><h3>CorruptionNET</h3><i class="go" aria-hidden="true">↗</i></div>
+          <p>Учебный бот для подготовки обращений</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap chapter" id="demo" aria-labelledby="demo-title">
+      <div class="heading" data-rise>
+        <h2 id="demo-title">Сайты для <em>бизнеса</em></h2>
+        <span>Три концепта с тестовыми данными</span>
+      </div>
+      <div class="projects examples">
+        <a class="project" href="demos/tavola.html" data-rise>
+          <div class="cover restaurant"><img src="demos/tavola.jpg" alt="" loading="lazy"><strong>Tavola</strong></div>
+          <div class="row"><h3>Ресторан</h3><i class="go" aria-hidden="true">↗</i></div>
+          <p>Соберите ужин и выберите время для брони.</p>
+        </a>
+        <a class="project" href="demos/srez.html" data-rise>
+          <div class="cover barber"><img src="demos/srez.jpg" alt="" loading="lazy"><strong>✳ СРЕЗ</strong></div>
+          <div class="row"><h3>Барбершоп</h3><i class="go" aria-hidden="true">↗</i></div>
+          <p>Сравните цены и запишитесь к мастеру.</p>
+        </a>
+        <a class="project" href="demos/lumi.html" data-rise>
+          <div class="cover clinic"><img src="demos/lumi.jpg" alt="" loading="lazy"><strong>✳ lumi</strong></div>
+          <div class="row"><h3>Стоматология</h3><i class="go" aria-hidden="true">↗</i></div>
+          <p>Выберите услугу и удобное время приёма.</p>
+        </a>
+      </div>
+    </section>
+    <section id="services" class="wrap chapter" aria-labelledby="services-title">
+      <div class="heading" data-rise>
+        <h2 id="services-title">Что я <em>делаю</em></h2>
+        <span>Выберите услугу, чтобы попробовать демо</span>
+      </div>
+      <div class="services">
+        <a class="service" href="#sites" data-open="sites" data-rise>
+          <svg class="drawing" data-shape="ribbon" viewBox="0 0 320 230" aria-hidden="true"></svg>
+          <h3>Сайты</h3>
+          <p>Лендинги, портфолио и сайты компаний с вёрсткой под телефон</p>
+          <span>Сравнить экраны<i aria-hidden="true">↗</i></span>
+        </a>
+        <a class="service" href="#metal" data-open="metal" data-rise>
+          <svg class="drawing" data-shape="ring" viewBox="0 0 320 230" aria-hidden="true"></svg>
+          <h3>3D-графика</h3>
+          <p>Модели на WebGL, которые реагируют на мышь и касания</p>
+          <span>Разобрать фигуру<i aria-hidden="true">↗</i></span>
+        </a>
+        <a class="service" href="#bot-demo" data-open="bot-demo" data-rise>
+          <svg class="drawing" data-shape="coil" viewBox="0 0 320 230" aria-hidden="true"></svg>
+          <h3>Telegram-боты</h3>
+          <p>Запись клиентов, сбор заявок и подготовка документов в чате</p>
+          <span>Пройти диалог<i aria-hidden="true">↗</i></span>
+        </a>
+        <a class="service" href="#scripts" data-open="scripts" data-rise>
+          <svg class="drawing" data-shape="fold" viewBox="0 0 320 230" aria-hidden="true"></svg>
+          <h3>Скрипты</h3>
+          <p>Сведение таблиц, поиск повторов и выгрузка отчётов</p>
+          <span>Собрать отчёт<i aria-hidden="true">↗</i></span>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="chapter wrap" aria-labelledby="about-title">
+      <div data-rise>
+        <h2 id="about-title">Привет<span>,</span><br>я <em>Хари</em></h2>
+        <div class="facts">Караганда &nbsp; / &nbsp; RU + EN</div>
+      </div>
+      <div class="bio" data-rise>
+        <p>В интернете я Xarri. Больше всего люблю писать код, который можно потрогать. Попробуйте <a href="#top">потянуть за металл</a> на главной. Когда вы отпускаете фигуру, она возвращается в исходную форму. Для этого я смоделировал движение пружины.</p>
+        <p>В колледже я собрал команду <a href="https://4emfold.pages.dev/">4emfold</a>. Нас четверо — три разработчика и дизайнер. Я веду проекты и пишу код. Небольшую задачу возьму сам, а если нужен дизайн или ещё один разработчик, подключу ребят.</p>
+        <div class="stack" aria-label="Технологии"><span>HTML / CSS</span><span>JavaScript</span><span>WebGL</span><span>Python</span><span>C#</span><span>SQL</span></div>
+      </div>
+    </section>
+    <section id="process" class="chapter wrap" aria-labelledby="process-title">
+      <h2 id="process-title" data-rise>Как <em>работаю</em></h2>
+      <div class="faq" data-rise>
+        <details open><summary>Можно начать без ТЗ?</summary><p>Да. Пришлите пример сайта, набросок или голосовое. Я спрошу, кто будет пользоваться проектом и что человек хочет сделать.</p></details>
+        <details><summary>Как узнаю цену и сроки?</summary><p>Разберём, что нужно к запуску, а что можно отложить. Распишу задачи и договоримся о стоимости и сроках до начала разработки.</p></details>
+        <details><summary>Когда можно всё попробовать?</summary><p>Как только соберу рабочую версию, пришлю ссылку. Например, вы сможете открыть сайт с телефона, заполнить форму и проверить, пришла ли заявка в Telegram.</p></details>
+        <details><summary>Что останется у меня после запуска?</summary><p>Передам исходники и покажу, как с ними работать. Для сайта разберём, где менять текст и цены, для бота — как обновлять вопросы и ответы.</p></details>
+      </div>
+    </section>
+    <footer class="contact-grid" id="contact" aria-labelledby="contact-title">
+      <svg class="drawing" data-shape="wave" viewBox="0 0 620 300" aria-hidden="true"></svg>
+      <div class="wrap">
+        <div class="availability"><i></i>На связи</div>
+        <h2 id="contact-title" data-rise>Обсудим <em>проект?</em></h2>
+        <p>В Telegram отвечаю сам. Можно написать напрямую или составить заявку здесь.</p>
+        <a class="primary" data-enquiry href="https://t.me/qodesi">Составить заявку <span aria-hidden="true">↗</span></a>
+        <div class="channels">
+          <div><a href="https://t.me/qodesi">Telegram <span>@qodesi</span> ↗</a><button data-copy="@qodesi" aria-label="Скопировать ник"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg></button></div>
+          <div><a href="https://wa.me/77066003817">WhatsApp <span>+7 706 600 38 17</span> ↗</a><button data-copy="+77066003817" aria-label="Скопировать номер"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg></button></div>
+        </div>
+        <p role="status" id="copied"></p>
+        <div class="sign"><a href="#top" aria-label="Xarri, в начало" class="brand"><svg viewBox="0 0 647 104" aria-hidden="true">
+            <path fill="currentColor" d="M1 2H24L76 44 128 2H150L87 52 151 102H127L75 60 23 102H0L64 52Z"/>
+            <path d="M156 108 220 9H236L300 108M178 72H278M317 102V9H415Q442 9 442 31V37Q442 58 415 58H317M394 58 450 108M473 102V9H571Q598 9 598 31V37Q598 58 571 58H473M550 58 606 108M640 2V102" stroke="currentColor" stroke-width="14" fill="none" stroke-linejoin="round"/>
+          </svg></a><a href="https://4emfold.pages.dev/">Команда 4emfold ↗</a><a href="#top">Наверх ↑</a></div>
+      </div>
+    </footer>
+  </main>
+  <dialog id="viewer" aria-label="Скульптура">
+    <div class="lightbox">
+      <div class="viewer-head">
+        <button id="save-art"><svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Скачать PNG</button>
+        <button type="button" class="dismiss" aria-label="Закрыть">×</button>
+      </div>
+      <div class="mode-picker" role="group" aria-label="Управление скульптурой">
+        <button id="stretch" aria-pressed="true">Тянуть</button>
+        <button id="rotate" aria-pressed="false">Вращать</button>
+        <button id="reset-view" title="Вернуть исходный ракурс" aria-label="Вернуть исходный ракурс">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </dialog>
+  <div class="studio">
+    <dialog class="sheet wide" id="crm" aria-label="4emtype CRM">
+      <div class="sheet-head"><strong>4emtype CRM</strong><button type="button" class="dismiss" aria-label="Закрыть">×</button></div>
+      <article id="crm-example"></article>
+      <a class="sheet-action" href="https://t.me/qodesi" data-enquiry="crm">Обсудить похожий проект <span aria-hidden="true">↗</span></a>
+    </dialog>
+    <dialog id="sites" class="sheet" aria-label="Сайты">
+      <div class="sheet-head"><strong>Сайты</strong><button type="button" class="dismiss" aria-label="Закрыть">×</button></div>
+      <article aria-label="Адаптивные сайты">
+            <div class="sample devices">
+              <div class="sample-bar"><span>4emfold</span><span id="resolution">1265 × 712</span></div>
+              <div class="device-frame">
+                <img src="desktop.jpg" alt="Сайт 4emfold на компьютере" width="1265" height="712" loading="lazy">
+                <img src="mobile.jpg" alt="На телефоне звезда стоит под заголовком" width="375" height="844" hidden loading="lazy">
+              </div>
+              <div class="switch" role="group" aria-label="Версия сайта" hidden>
+                <button type="button" aria-pressed="true">Компьютер</button>
+                <button type="button" aria-pressed="false">Телефон</button>
+              </div>
+            </div>
+            <p>На компьютере звезда стоит рядом с текстом. На телефоне я перенёс её под кнопку, чтобы заголовку хватило места</p>
+          </article>
+      <a class="sheet-action" href="https://t.me/qodesi" data-enquiry="sites">Обсудить похожий проект <span aria-hidden="true">↗</span></a>
+    </dialog>
+    <dialog id="metal" class="sheet" aria-label="3D-графика">
+      <div class="sheet-head"><strong>3D-графика</strong><button type="button" class="dismiss" aria-label="Закрыть">×</button></div>
+      <article aria-label="Интерактивная 3D-графика">
+        <div class="comparison sample">
+          <div class="micro"><span>Каркас</span><span>Металл</span></div>
+          <div class="model"><canvas aria-hidden="true"></canvas></div>
+          <label class="divider" hidden>
+            <input type="range" min="0" max="100" value="48" aria-label="Сколько каркаса показать, в процентах">
+            <span aria-hidden="true">↔</span>
+          </label>
+        </div>
+            <p class="instructions" hidden>Передвиньте ползунок вправо, чтобы увидеть, как движется сетка под слоем металла</p>
+            <details class="tech-note"><summary>Как я сделал жидкий металл</summary>
+              <p>Я провожу сечение вдоль замкнутой кривой и постепенно поворачиваю его. Когда вы тянете фигуру, сетка растягивается под пальцем, а отражения пересчитываются по новой форме.</p>
+              <p>Для демо и на телефонах использую 11 520 треугольников вместо 46 080. За пределами экрана останавливаю анимацию. Графику пишу на JavaScript и GLSL для WebGL</p>
+              <a href="#top">Потянуть металл на главной ↑</a>
+            </details>
+          </article>
+      <a class="sheet-action" href="https://t.me/qodesi" data-enquiry="metal">Обсудить похожий проект <span aria-hidden="true">↗</span></a>
+    </dialog>
+    <dialog id="bot-demo" class="sheet" aria-label="Telegram-боты">
+      <div class="sheet-head"><strong>Telegram-боты</strong><button type="button" class="dismiss" aria-label="Закрыть">×</button></div>
+      <article aria-label="Пример диалога с Telegram-ботом">
+            <div class="sample messenger">
+              <div class="sample-bar"><span>CorruptionNET</span><span>Демо</span></div>
+              <div class="chat" aria-live="polite" aria-atomic="true">
+                <p>Представим, что вы готовите обращение. Что произошло?</p>
+              </div>
+              <div class="responses" hidden></div>
+              <div class="disclaimer">Вымышленные данные. Демо работает без отправки</div>
+            </div>
+            <p>Здесь я сократил диалог до трёх вопросов. В самом боте можно сохранить черновик и скачать готовый документ</p>
+          </article>
+      <a class="sheet-action" href="https://t.me/qodesi" data-enquiry="bot-demo">Обсудить похожий проект <span aria-hidden="true">↗</span></a>
+    </dialog>
+    <dialog id="scripts" class="sheet" aria-label="Скрипты">
+      <div class="sheet-head"><strong>Скрипты</strong><button type="button" class="dismiss" aria-label="Закрыть">×</button></div>
+      <article aria-label="Объединение таблиц">
+            <div class="sample ledger">
+              <div class="sample-bar"><span>Отчёт по заказам</span><span>Демо</span></div>
+              <div class="sheets"></div>
+              <p class="result" role="status">В двух таблицах один заказ повторяется</p>
+              <div class="report-actions" hidden>
+                <button type="button" class="primary">Объединить таблицы</button>
+                <a download="orders.csv" hidden>Скачать CSV ↓</a>
+              </div>
+            </div>
+            <p>Браузер сверяет номера заказов и считает сумму без повторов. Ниже — тот же расчёт на Python и SQL</p>
+            <a class="source" href="orders.py.txt" target="_blank" rel="noopener">Посмотреть решение на Python и SQL ↗</a>
+          </article>
+      <a class="sheet-action" href="https://t.me/qodesi" data-enquiry="scripts">Обсудить похожий проект <span aria-hidden="true">↗</span></a>
+    </dialog>
+    <dialog id="team-site" class="sheet wide" aria-label="Сайт команды">
+      <div class="sheet-head"><strong>Сайт команды</strong><button type="button" class="dismiss" aria-label="Закрыть">×</button></div>
+      <article class="story" aria-labelledby="project-title">
+        <div class="case">
+          <div class="poster" data-slide="0" id="showcase">
+            <div class="micro"><span>4emfold</span><span id="count">01 / 04</span></div>
+            <svg class="sky" viewBox="0 0 800 680" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+            <div class="star" aria-hidden="true"><i></i><img src="star-core.webp" width="1536" height="1024" alt=""><i></i></div>
+            <div class="screens">
+              <img class="desktop" src="desktop.jpg" loading="lazy" width="1265" height="712" alt="Главная 4emfold на широком экране">
+              <img class="phone" src="mobile.jpg" loading="lazy" width="375" height="844" alt="Главная 4emfold на телефоне. Кнопка «Обсудить идею» над звездой">
+              <img class="brief" src="brief.jpg" loading="lazy" width="600" height="1008" alt="Выбор типа проекта на первом шаге брифа">
+            </div>
+            <div class="transport">
+              <button type="button" aria-label="Предыдущий экран">←</button>
+              <span class="scale" aria-hidden="true"></span>
+              <button type="button" aria-label="Следующий экран">→</button>
+            </div>
+          </div>
+          <div class="case-text">
+            <div class="micro">HTML <b>/</b> CSS <b>/</b> JS</div>
+            <h2 id="project-title">4emfold</h2>
+            <div class="steps" aria-label="Экраны проекта">
+              <button aria-controls="showcase" aria-pressed="true">Идея</button>
+              <button aria-controls="showcase" aria-pressed="false">Сайт</button>
+              <button aria-controls="showcase" aria-pressed="false">Телефон</button>
+              <button aria-controls="showcase" aria-pressed="false">Бриф</button>
+            </div>
+            <div class="notes" aria-live="polite">
+              <p>Мы хотели принимать заявки даже от тех, у кого пока нет ТЗ. Я сделал короткий бриф. На старте хватит фразы «Открываю кофейню, нужен сайт»</p>
+              <p hidden>Я сделал сайт на русском и английском. Под заголовком поставил кнопку для связи. Она ведёт прямо к брифу</p>
+              <p hidden>Открыл сайт на телефоне — звёзды летят прямо по заголовку. Читать трудно, а убирать их жалко. Сдвинул поток вправо и опустил большую звезду под текст</p>
+              <p hidden>На первом шаге достаточно описать задачу. На втором можно указать срок, на третьем я спрашиваю имя и контакт. Перед отправкой в Telegram можно перечитать текст и вернуться к любому ответу</p>
+            </div>
+            <button class="demo" type="button" aria-haspopup="dialog" hidden>Пройти бриф на примере <span>↗</span></button>
+            <div class="credits">Я написал фронтенд и собрал бриф. Дизайн — tsure-e<br>Kasslik помог выбрать стиль, DI сделал игру для 404</div>
+            <a class="visit" href="https://4emfold.pages.dev/">Открыть 4emfold <span>↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <a class="sheet-action" href="https://t.me/qodesi" data-enquiry="team-site">Обсудить похожий проект <span aria-hidden="true">↗</span></a>
+    </dialog>
+    <dialog id="corruptionnet" class="sheet" aria-label="CorruptionNET">
+      <div class="sheet-head"><strong>CorruptionNET</strong><button type="button" class="dismiss" aria-label="Закрыть">×</button></div>
+      <article class="bot-case">
+          <div>
+            <div class="micro">Учебный проект</div>
+            <h2>Черновик в чате</h2>
+            <div class="tech">Python <b>/</b> SQLite <b>/</b> Telegram</div>
+          </div>
+          <div>
+            <p>С чего начать обращение о возможной коррупции? Какие детали пригодятся? Я сделал Telegram-бота, который спрашивает о событии, месте и материалах, а затем собирает ответы в один текст</p>
+            <p>Черновик хранится в SQLite. К нему можно вернуться, исправить ответ и скачать PDF или DOCX. Бот работает на русском и английском</p>
+            <p>Один из тестов проверяет неприятный случай. Если вместо чата оператора указать ID самого бота, пользователь не должен увидеть «Отправлено». Всего в проекте 11 автоматических тестов</p>
+            <p class="credits">Учебный бот не регистрирует обращения в госорганах</p>
+            <a class="visit" href="#bot-demo" data-open="bot-demo">Попробовать диалог <span>↗</span></a>
+          </div>
+        </article>
+
+      <a class="sheet-action" href="https://t.me/qodesi" data-enquiry="corruptionnet">Обсудить похожий проект <span aria-hidden="true">↗</span></a>
+    </dialog>
+    <dialog id="brief-demo" aria-labelledby="demo-title">
+      <form>
+        <div class="micro">4emfold / Пример <button class="close" type="button" aria-label="Закрыть">×</button></div>
+        <h2 id="demo-title">Ваш сайт</h2>
+        <p class="demo-status" aria-live="polite"></p>
+        <fieldset><legend>Какой сайт вам нужен?</legend><label><input type="radio" name="project" value="Лендинг" checked> Лендинг</label><label><input type="radio" name="project" value="Сайт компании"> Сайт компании</label><label>Что посетитель должен найти на сайте?<textarea name="idea" rows="2" maxlength="300" required>меню кофейни с ценами и адрес на карте</textarea></label></fieldset>
+        <fieldset hidden><legend>Когда хотите запуститься?</legend><label><input type="radio" name="time" value="В ближайший месяц" checked> В ближайший месяц</label><label><input type="radio" name="time" value="Через 1–3 месяца"> Через 1–3 месяца</label><label><input type="radio" name="time" value="Пока не знаю"> Пока не знаю</label></fieldset>
+        <fieldset hidden><legend>Как с вами связаться?</legend><label>Имя<input type="text" maxlength="60" name="client" value="Алекс" required></label><label>Почта или ник в Telegram<input type="text" maxlength="100" name="contact" value="alex@example.com" required></label></fieldset>
+        <output hidden></output>
+        <small>Оставьте тестовые данные. Пример работает только в этом окне</small>
+        <div class="actions"><button type="button" class="back">Назад</button><button class="next">Далее →</button></div>
+      </form>
+    </dialog>
+  </div>
+</body>
+</html>

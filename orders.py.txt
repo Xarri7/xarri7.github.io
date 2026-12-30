@@ -1,0 +1,26 @@
+﻿"""Демо Xarri. Сохраните как orders.py и запустите в Python 3.
+Используются только учебные данные, база хранится в памяти.
+"""
+
+import sqlite3
+from contextlib import closing
+
+batches = [
+    [(101, 12000), (102, 8000), (103, 17000)],
+    [(103, 17000), (104, 9000), (105, 15000)],
+]
+
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE orders (id INTEGER PRIMARY KEY, amount INTEGER NOT NULL)")
+    for batch in batches:
+        db.executemany(
+            """INSERT INTO orders (id, amount) VALUES (?, ?)
+               ON CONFLICT(id) DO UPDATE SET amount = excluded.amount""",
+            batch,
+        )
+    for number, amount in db.execute("SELECT id, amount FROM orders ORDER BY id"):
+        print(f"#{number}  {amount} KZT")
+
+    count, total = db.execute("SELECT COUNT(*), SUM(amount) FROM orders").fetchone()
+    print(f"Заказов {count}, сумма {total} KZT")
+    print(f"Повторов убрано {sum(map(len, batches)) - count}")

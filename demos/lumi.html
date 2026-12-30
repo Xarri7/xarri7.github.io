@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>lumi · Стоматология — концепт Xarri</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Стоматология. Интерактивная демонстрация сайта от Xarri. Организация вымышленная.">
+<link rel="stylesheet" href="demo.css"><script defer src="demo.js"></script>
+</head>
+<body class="lumi">
+<div class="note"><a href="../index.html#demo">← Портфолио Xarri</a><span>Демо · без записи</span></div>
+<header><a href="#" class="brand"><i>✳</i> lumi</a><nav><a href="#menu">Услуги</a><a href="#questions">Вопросы</a></nav><a href="#book" class="btn">Выбрать время ↗</a></header>
+<main><section class="hero"><div><small>Семейная стоматология &nbsp; / &nbsp; Караганда</small>
+<h1>Улыбка<br><i>начинается</i><br>с доверия.</h1>
+<p>Познакомимся, обсудим ваши вопросы и согласуем стоимость до начала лечения.</p><a class="btn" href="#book">Выбрать время &nbsp; ↗</a></div>
+<figure><img src="lumi.jpg" alt="Светлый кабинет с креслом стоматолога"><figcaption><b>✳</b> Приём взрослых<br>и детей</figcaption></figure></section>
+<section class="section" id="menu"><small>Направления</small><h2>С чего начнём?</h2><div id="items"></div></section>
+<section class="section" id="questions"><small>Перед приёмом</small><h2>Частые вопросы</h2>
+<details open><summary>Как проходит знакомство?</summary>Вы обсуждаете с врачом цель визита и возможные варианты лечения. План и стоимость согласуются отдельно.</details>
+<details><summary>Можно записать ребёнка?</summary>Выберите детский приём. В примере не нужно вводить имя или другие данные ребёнка.</details>
+<details><summary>Как изменить время?</summary>В черновике нажмите «Изменить» и выберите другое время. Пробную запись можно менять сколько угодно раз.</details></section>
+<section class="section book" id="book">
+<div><small>Демонстрация</small><h2>Планируем визит</h2><p>Выберите направление и удобное время. Вводить личные или медицинские данные не требуется.</p></div>
+<form id="booking">
+<label>Услуга<select name="service"></select></label>
+
+<label>Дата<select name="date"></select></label>
+<fieldset><legend>Время в Караганде</legend><div class="times"></div></fieldset>
+<button class="btn">Проверить запись ↗</button>
+<p class="fine">Все данные и цены условные. Ничего не отправляется.</p>
+</form>
+</section></main>
+<dialog aria-labelledby="check"><small>lumi / Демо</small><h2 id="check">Ваш выбор</h2><output></output><p>Это демонстрация. Реальной записи нет.</p><button class="btn" id="edit">Изменить</button> <button id="reset">Начать заново</button></dialog>
+<footer><b>lumi</b><a href="https://unsplash.com/photos/a-white-dental-chair-in-a-room-with-a-window-44jaETSVX2I">Фото · Unsplash ↗</a><a href="../index.html#contact">Хочу такой сайт ↗</a></footer>
+</body></html>

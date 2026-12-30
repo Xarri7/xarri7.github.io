@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#10100f">
+  <title>Страница не найдена — Xarri</title>
+  <style>
+    @font-face{font-family:Manrope;src:url(/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+    *{box-sizing:border-box}
+    body{margin:0;text-align:center;color:#faf6ee;background:radial-gradient(ellipse at 50% 32%,#47382d,#10100f 62%);font:500 16px Manrope,Arial,sans-serif}
+    main{min-height:100svh;display:grid;align-content:center;justify-items:center;padding:24px}
+    strong{display:flex;align-items:center;font-size:min(27vw,28svh);font-weight:500;line-height:1}
+    img{width:1.18em;aspect-ratio:1;object-fit:contain}
+    h1{font-size:clamp(28px,4vw,58px);letter-spacing:-.045em;font-weight:550;line-height:1.08;margin:.8em 0}
+    em{font:italic 1.07em Georgia,serif;color:#ff995e}
+    a{font-weight:650;background:#ff995e;color:#1c110b;padding:16px 24px;border-radius:32px;text-decoration:none}
+    a:hover{background:#ffb98b}
+  </style>
+</head>
+<body>
+  <main>
+    <strong role="img" aria-label="Ошибка 404">4<img src="/metal.png" alt="">4</strong>
+    <h1>Такой страницы <em>здесь нет</em></h1>
+    <a href="/">На главную Xarri ↗</a>
+  </main>
+  <script>
+    if(location.protocol==='file:'){
+      document.querySelector('img').src='metal.png';
+      document.querySelector('a').href='index.html';
+    }
+  </script>
+</body>
+</html>
